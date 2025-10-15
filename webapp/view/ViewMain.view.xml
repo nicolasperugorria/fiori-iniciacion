@@ -1,0 +1,9 @@
+<mvc:View controllerName="dev2.invoice2.controller.ViewMain"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <Text id="text1" text="Hello World"></Text>
+        </content>
+    </Page>
+</mvc:View>
